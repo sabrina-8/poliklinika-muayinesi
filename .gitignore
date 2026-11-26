@@ -1,0 +1,18 @@
+# Raw course data is not published
+*.rds
+
+# R and RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*_cache/
+*_files/
+
+# macOS and Office temp files
+.DS_Store
+~$*
+
+# Rendered report and app data contain samples of the course data
+docs/
+Shiny/data/
+*.html
