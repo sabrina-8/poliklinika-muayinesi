@@ -6,7 +6,19 @@ An end-to-end analysis of a synthetic outpatient clinic: **132 607 patients, 1.2
 
 📄 **Report:** full analysis in R Markdown · 📊 **Dashboard:** R Shiny app in [`Shiny/`](Shiny/)
 
-> The course dataset is not shared publicly, so this repository contains **code only**: no raw data, no rendered report with data samples and no app data.
+> The course dataset is not shared publicly, so this repository contains **code only**: no raw data, no rendered report with data samples and no app data. The screenshots below show aggregated results only.
+
+![Dashboard home page](images/1_ana_sehife.png)
+
+---
+
+## Dashboard
+
+| Clinic load: visits per year and visit types | Data quality: 29 problems and what was done |
+|---|---|
+| ![Overview](images/2_umumi_baxis.png) | ![Anomalies](images/5_anomaliyalar.png) |
+| **Hypothesis F2:** children with asthma come to emergency care twice as often (t-test, p < 0.0001) | **Forecast:** visits of patients 65+, model error 2.4% vs 3.3% for the naive method |
+| ![Hypothesis F2](images/3_ferziyye_f2.png) | ![Forecast 65+](images/4_proqnoz_65.png) |
 
 ---
 
@@ -33,6 +45,7 @@ An end-to-end analysis of a synthetic outpatient clinic: **132 607 patients, 1.2
 ```
 ├── DA Yekun Layihə Sabrina S 20261112.Rmd   # full analysis (R Markdown)
 ├── code_academy_logo.png
+├── images/                                 # dashboard screenshots
 └── Shiny/
     ├── app.R          # dashboard: ui + server
     ├── hazirliq.R     # runs the report code and saves small tables for the app
